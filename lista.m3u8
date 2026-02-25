@@ -1,0 +1,70 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-id="" tvg-name="A&E" tvg-logo="https://yt3.googleusercontent.com/8kJOjxBvuSB3wDZvB8ncO_HuGp2uSUrF8nHV-_x0ZN_aOyjygOFWleWSxmRfuvHQAH8fhpY4THk=s900-c-k-c0x00ffffff-no-rj" group-title="Série",A&E
+https://canais.fazoeli.co.za/fontes/smart/ae.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Band sporte" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPzIwAN_Mioh68oWsxlR3sndx3tSWtqDtvStk8mJ7Ms-W-ro1Q9Ee3zDJs&s=10" group-title="Esportes",Band sporte
+https://canais.fazoeli.co.za/fontes/smart/bandsports.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Cartoon gospel" tvg-logo="https://ipgotv.net.br/tv/gcartoon/LOGO_GCARTOON1.png" group-title="",Cartoon gospel
+https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Cine Max" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQg22h_9Stu8jBe9dpEJJPE7aMP3-8Hk2jJnxff3XRf2CRRDN7w5otizQ0&s=10" group-title="Filmes",Cine Max
+https://canais.fazoeli.co.za/fontes/smart/cinemax.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Combate" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9yc-hfoJokoFpPYWIs4WHHKyv94fxOQES2qxy6hIzMQ&s=10" group-title="Luta",Combate
+https://canais.fazoeli.co.za/fontes/smart/combate.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="HBO XTREME" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUGbj613doA_lyYhNByuF0DRhIk9yKSfzkLA&s" group-title="Filmes",HBO XTREME
+https://canais.fazoeli.co.za/fontes/smart/hboxtreme.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 3" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkMT387L0AdllGE7VUEDC87Cs-TWHuD2gE-w&s" group-title="FUTBOOL",ESPN 3
+https://canais.fazoeli.co.za/fontes/smart/espn3.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 2" tvg-logo="https://static.wikia.nocookie.net/tvpediabrasil/images/4/4c/Espn2logo2.jpg/revision/latest/scale-to-width-down/1200?cb=20220119222439&path-prefix=pt-br" group-title="FUTBOOL",ESPN 2
+https://canais.fazoeli.co.za/fontes/smart/espn2.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="espn" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxx1HqKQ4BRyKRAenn2GMc5kb65GlOXaW7qQ&s" group-title="",espn
+https://canais.fazoeli.co.za/fontes/smart/espn.m3u8
+
+# GERADO PELO GERADOR IPTV BLINDADO 3.1
+# MODO BLINDADO ATIVO
+
+# ===== DNS RECOMENDADO =====
+# Cloudflare DNS
+# 1.1.1.1
+# 1.0.0.1
+
+#EXTINF:-1 tvg-id="" tvg-name="cartoon network" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnNSCsHTEBwPxabFaYYdTo1980tTIgl_SPug&s" group-title="",cartoon network
+https://canais.fazoeli.co.za/fontes/smart/cartoonnetwork.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="HBO" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9zj0zR_6ceAyr26aNS7SjR-di_AXLXmn6UQ&s" group-title="filmes",HBO
+https://canais.fazoeli.co.za/fontes/smart/hbo.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="looading" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTn4rSG-vwlhCd6h1VaWl2X5vp-0qYG24YEIQ&s" group-title="series",looading
+https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Sony moveis" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3p5EBtWI_ifFBcroGJejarTtwzK9n5DOTlg&s" group-title="filmes",Sony moveis
+https://origin-07.nxplay.com.br/SONY_MOVIES/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Space" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnNiWpaDAlq4qvMHI-22W-2xRRtY165tOewQ&s" group-title="",Space
+https://canais.fazoeli.co.za/fontes/smart/space.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Megapix" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFzpdZYPalZeDoz4V8pfWHERq2DJgJWRLu9UAynZZzz0Htx2gS8tcspF0&s=10" group-title="Filmes",Megapix
+https://canais.fazoeli.co.za/fontes/smart/megapix.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Premiere" tvg-logo="https://assets.goal.com/images/v3/bltf395068874dfe7f9/feb9c2070b32898e950adae21b937982f722cd41.jpg?auto=webp&format=pjpg&width=3840&quality=60" group-title="Futebol",Premiere
+https://canais.fazoeli.co.za/fontes/smart/premiere.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Sport tv 3" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJqRRuQvTi1RkgY9QF4kAXZeXBTy13ULKSJAa-QMcj2w&s" group-title="Sporte",Sport tv 3
+https://canais.fazoeli.co.za/fontes/smart/sportv3.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Sporte tv 2" tvg-logo="https://static.wikia.nocookie.net/tvpediabrasil/images/7/77/Stv2-21.jpg/revision/latest?cb=20240215020517&path-prefix=pt-br" group-title="Esporte",Sporte tv 2
+https://canais.fazoeli.co.za/fontes/smart/sportv2.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="TNT" tvg-logo="https://i.pinimg.com/736x/3e/00/bd/3e00bdf569b2736ce9dc76afa6e15119.jpg" group-title="Séries",TNT
+https://canais.fazoeli.co.za/fontes/smart/tnt.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Universal chanel" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOystDmuth8rgJ8OYXaaPAvxe0JMDkP3WCZh5bbjKYjREZ7sV2Av5WvhQ&s=10" group-title="Filmes",Universal chanel
+https://canais.fazoeli.co.za/fontes/smart/universaltv.m3u8
+
